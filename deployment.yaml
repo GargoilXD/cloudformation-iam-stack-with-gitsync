@@ -1,3 +1,4 @@
 template-file-path: template.yaml
 parameters:
-  PasswordLength: 12
+  PasswordLength: '12'
+tags: {}
